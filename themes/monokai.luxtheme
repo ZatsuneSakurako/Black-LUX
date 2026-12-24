@@ -1,18 +1,18 @@
 {
   "format": 1,
   "nom": "Monokai",
-  "auteur": "Zatsune Sakurako (based on JetBrains Monokai)",
+  "auteur": "Black-Lab",
   "mode": "sombre",
   "police": "",
   "interface": {
     "fond": "#272822",
     "texte": "#f8f8f2",
-    "discret": "#75715e",
+    "discret": "#a39e90",
     "accent": "#f92672"
   },
   "syntaxe": {
     "commentaire": {
-      "couleur": "#75715e",
+      "couleur": "#a39e90",
       "gras": false,
       "italique": true
     },
